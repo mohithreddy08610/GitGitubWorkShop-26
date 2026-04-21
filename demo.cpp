@@ -1,7 +1,8 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int a=30;
+    long a;
+    a=300;
     cout<<"The value of a is "<<a<<endl;
     return 0;
 }
